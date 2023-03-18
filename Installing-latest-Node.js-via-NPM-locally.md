@@ -38,3 +38,9 @@ to be able to invoke the latest version of Node from the terminal you need to up
 ```
 cd node/latest/bin && export PATH="$PWD":"$PATH"
 ```
+
+at the time of writing the latest version of node was
+```
+node --version
+v19.8.1
+```
