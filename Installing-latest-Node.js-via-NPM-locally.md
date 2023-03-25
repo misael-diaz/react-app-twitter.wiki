@@ -1,4 +1,6 @@
-This wiki is based on this [tutorial](https://phoenixnap.com/kb/update-node-js-version)
+If you wish to install the latest version of Node system wide you can follow the steps
+given in this [tutorial](https://phoenixnap.com/kb/update-node-js-version); if you want
+to proceed with a local installation continue reading.
 
 Install Node's version manager locally:
 ```
