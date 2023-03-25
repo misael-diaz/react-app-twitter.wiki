@@ -1,44 +1,36 @@
 This wiki is based on this [tutorial](https://phoenixnap.com/kb/update-node-js-version)
 
 Install Node's version manager locally:
-
 ```
 npm install --save n
 ```
 
-change directory to
+prepend the PATH with the installation directory so that the latest version of Node's
+version manager gets executed when you invoke it on the terminal:
 ```
-cd node_modules/n/bin
-```
-
-and export the current path (`/full/path/to/your/nodejs/project/node_modules/n/bin`) so that the latest version of Node's version manager gets executed when you invoke it on the terminal:
-```
-export PATH="$PWD":"$PATH"
+export PATH="$PWD/node_modules/n/bin":"$PATH"
 ```
 
-create a installation directory for the latest version of Node at the same level as the `node_modules` directory:
+create an installation directory for the latest version of Node at the same level as
+the `node_modules` directory:
 ```
 mkdir -p node/latest
 ```
 
-change directory
+and export `N_PREFIX`:
 ```
-cd node/latest
-```
-
-and export the `N_PREFIX`
-```
-export N_PREFIX="$PWD"
+export N_PREFIX="$PWD/node/latest"
 ```
 
-and install the latest version of Node by executing
+and install the latest version of Node by executing:
 ```
 n latest
 ```
 
-to be able to invoke the latest version of Node from the terminal you need to update the PATH
+prepend the PATH so that the locally installed version of Node gets executed when you
+invoke it on the terminal:
 ```
-cd node/latest/bin && export PATH="$PWD":"$PATH"
+export PATH="$PWD/node/latest/bin":"$PATH"
 ```
 
 at the time of writing the latest version of node was
@@ -46,3 +38,5 @@ at the time of writing the latest version of node was
 node --version
 v19.8.1
 ```
+
+Cheers!
